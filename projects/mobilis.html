@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        MOBILIS
+    </title>
+
+    <link rel="stylesheet"
+          href="../style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+
+    <!-- ========================= -->
+    <!-- NAVBAR -->
+    <!-- ========================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            HK
+        </div>
+
+        <nav>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="../index.html">
+                        Home
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+
+<section class="project-hero"><div class="project-hero-content"><h1>MOBILIS</h1>
+<p class="project-hero-description">A voice-controlled smart assistive mobility system that enhances conventional wheelchairs.</p>
+<div class="project-tags"><span>ESP32</span><span>MIT App Inventor</span><span>Wi-Fi</span><span>Ultrasonic Sensing</span></div></div></section>
+<section class="project-banner-section"><img src="../images/mobilis.jpg" alt="Labelled MOBILIS prototype" class="project-banner-image"></section>
+<section class="project-content-section reveal"><div class="section-header"><h2>Project Overview</h2></div><div class="project-content-card"><p>MOBILIS adds voice control, destination assistance and obstacle detection to a conventional wheelchair, with a focus on accessibility, safety and affordability.</p></div></section>
+<section class="project-content-section reveal"><div class="section-header"><h2>Problem Statement</h2></div><div class="project-content-card"><p>Conventional wheelchairs often need significant physical effort or caregiver help, which is difficult for users with limited upper-body strength or motor control.</p></div></section>
+<section class="project-content-section reveal"><div class="section-header"><h2>System Flow</h2></div><div class="project-content-card"><ol class="flow"><li>Voice command or button</li><li>Mobile app</li><li>Wi-Fi (HTTP)</li><li>ESP32</li><li>Servo and L298N motors</li></ol><p class="note">The HC-SR04 ultrasonic sensor feeds the ESP32 and stops the motors when an obstacle is too close.</p></div></section>
+<section class="project-content-section reveal"><div class="section-header"><h2>How It Works</h2></div><div class="project-content-card"><ul class="workflow-list"><li>The user speaks a command or taps a button in the mobile app</li><li>The app sends it as an HTTP request to the ESP32’s Wi-Fi access point</li><li>A servo sets the steering angle and an L298N driver runs two DC motors</li><li>An HC-SR04 sensor stops the motors and centres the steering when an obstacle is too close</li></ul></div></section>
+<section class="project-content-section reveal"><div class="section-header"><h2>Key Features</h2></div><div class="project-content-card"><ul class="workflow-list"><li>Voice commands: forward, left, right and stop</li><li>Button controls for users who cannot use voice</li><li>Saved destination selection in the app</li><li>Automatic emergency stop</li></ul></div></section>
+<section class="project-content-section reveal"><div class="section-header"><h2>Hardware</h2></div><div class="project-content-card"><ul class="workflow-list"><li>ESP32 Dev Module</li><li>L298N motor driver and two TT DC motors</li><li>SG90 servo and HC-SR04 ultrasonic sensor</li><li>Two 18650 cells, TP4056 charger and MT3608 boost converter</li></ul></div></section>
+<footer class="footer"><p>© 2026 Hariharan K — Portfolio</p></footer>
+<script src="../script.js"></script>
+</body></html>
