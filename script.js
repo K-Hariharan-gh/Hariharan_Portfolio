@@ -1,29 +1,4 @@
 /* ========================= */
-/* NAVBAR SCROLL EFFECT */
-/* ========================= */
-
-const navbar = document.querySelector(".navbar");
-
-window.addEventListener("scroll", () => {
-
-    if(window.scrollY > 50){
-
-        navbar.style.background = "rgba(5,5,10,0.95)";
-        navbar.style.borderBottom = "1px solid rgba(255,255,255,0.08)";
-
-    }
-    else{
-
-        navbar.style.background = "rgba(10,10,15,0.7)";
-        navbar.style.borderBottom = "1px solid rgba(255,255,255,0.08)";
-
-    }
-
-});
-
-
-
-/* ========================= */
 /* SMOOTH REVEAL ANIMATION */
 /* ========================= */
 
@@ -38,11 +13,6 @@ const revealObserver = new IntersectionObserver((entries) => {
     if(entry.isIntersecting){
 
         entry.target.classList.add("active-reveal");
-
-    }
-    else{
-
-        entry.target.classList.remove("active-reveal");
 
     }
 
@@ -159,22 +129,6 @@ window.addEventListener("scroll", () => {
         }
 
     });
-
-});
-
-
-
-/* ========================= */
-/* PARALLAX HERO EFFECT */
-/* ========================= */
-
-const hero = document.querySelector(".hero");
-
-window.addEventListener("scroll", () => {
-
-    let offset = window.scrollY;
-
-    hero.style.backgroundPositionY = offset * 0.4 + "px";
 
 });
 
